@@ -95,7 +95,7 @@ description: "Professional experience of Kirtunia Rahul."
           <span class="degree-badge">Wind Blade Structural Engineer</span>
           <h3>GE Vernova</h3>
           <h4>Greenville, South Carolina</h4>
-          <p class="education-meta">Nov 9, 2026–Present</p>
+          <p class="education-meta">Nov 2026–Present</p>
         </div>
       </article>
 
