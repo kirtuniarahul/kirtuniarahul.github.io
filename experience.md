@@ -108,7 +108,7 @@ description: "Professional experience of Kirtunia Rahul."
           <span class="degree-badge">Senior Composite Structural Engineer</span>
           <h3>Latham</h3>
           <h4>Zephyrhills, Florida</h4>
-          <p class="education-meta">Jan 2026–Nov 6, 2026</p>
+          <p class="education-meta">Jan 2026–Nov 2026</p>
           <ul>
             <li>Supported multiple new product launches through FEA-based structural stress and failure analysis and load case development for manufacturing validation of composite structures under service, transportation, and extreme loading conditions.</li>
             <li>Performed design iterations and structural assessments to evaluate stress, deformation, failure risk, laminate configuration, and reinforcement requirements while balancing structural performance, manufacturability, and cost.</li>
