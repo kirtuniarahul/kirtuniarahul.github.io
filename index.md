@@ -141,6 +141,8 @@ description: "Engineering portfolio of Kirtunia Rahul, Ph.D."
       <a href="mailto:kirtunia_rahul1@alumni.baylor.edu">Email Me</a>
       <a href="https://www.linkedin.com/in/kirtunia-rahul" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/kirtuniarahul" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=qV4mZ14AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://www.researchgate.net/profile/Kirtunia-Rahul" target="_blank" rel="noopener">ResearchGate</a>
     </div>
   </div>
 </section>
